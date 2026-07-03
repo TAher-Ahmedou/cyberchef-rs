@@ -1,0 +1,32 @@
+[package]
+name = "cyberchef-rs"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "cyberchef"
+path = "src/main.rs"
+
+[dependencies]
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Encodage
+base64 = "0.21"
+hex = "0.4"
+urlencoding = "2.1"
+
+# Hachage
+md5 = "0.7"
+sha2 = "0.10"
+sha1 = "0.10"
+
+# Expressions régulières (extraction)
+regex = "1"
+
+# Calcul entropie / stats
+ordered-float = "3"
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"

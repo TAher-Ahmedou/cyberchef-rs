@@ -1,0 +1,3 @@
+Hello World! Contact us at admin@example.com or user@test.org
+Server IPs: 192.168.1.1 and 10.0.0.254
+Visit https://example.com or http://test.org/page
