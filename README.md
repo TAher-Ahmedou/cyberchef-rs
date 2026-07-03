@@ -4,7 +4,7 @@ A simple command-line data transformation tool written in Rust, inspired by Cybe
 
 ## Installation
 
-    git clone <your-repo>
+    git clone TAher-Ahmedou
     cd cyberchef-rs
     cargo build --release
 
